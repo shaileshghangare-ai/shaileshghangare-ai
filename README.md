@@ -1,65 +1,36 @@
+# Shailesh Ghangare
 
-# Hi, I'm Shailesh Ghangare 👋
+**Aspiring SOC Analyst L1** · Nagpur, India · Open to entry-level security roles and internships
 
-### Cybersecurity Fresher | Aspiring SOC Analyst L1
+[Email me](mailto:shaileshghangare@gmail.com) · [Network monitor demo report](https://github.com/shaileshghangare-ai/Network-Intrusion-Detection-System/blob/main/docs/demo-report.pdf) · [File activity lab report](https://github.com/shaileshghangare-ai/Ransomware-Detection-System/blob/main/docs/sample-report.pdf)
 
-📍 Nagpur, Maharashtra, India  
-🎯 Open to Entry-Level Cybersecurity Opportunities
+I build Python tools to investigate security alerts on Windows and Linux. I use logs and packet data to decide which alerts need a closer look.
 
-## 👨‍💻 About Me
+## Featured investigations
 
-I am a cybersecurity enthusiast with hands-on laboratory experience in security monitoring, SIEM, threat detection, log analysis, vulnerability assessment and digital forensics.
+| Project | What I investigated | Results |
+| --- | --- | --- |
+| [Windows SOC lab](https://github.com/shaileshghangare-ai/SOC-Analyst-Lab) | Used PowerShell and Python to match successful logons with special privileges by Logon ID. | Reviewed **1,000 security events** and correlated all **11 privilege events** with logons. |
+| [Wazuh SIEM lab](https://github.com/shaileshghangare-ai/Wazuh-SIEM-Lab) | Built a Streamlit dashboard to filter alerts by severity, map activity to MITRE ATT&CK and verify evidence with SHA-256. | Investigated **11 alerts** across SSH authentication, file changes, sudo activity and a custom rule. |
+| [Network intrusion detection](https://github.com/shaileshghangare-ai/Network-Intrusion-Detection-System) | Built a passive TCP monitor with Scapy, alert review states and IP masking for PDF and CSV exports. | Tested IPv4 and IPv6 capture on Windows. **20 automated tests passed** for [v0.2.0](https://github.com/shaileshghangare-ai/Network-Intrusion-Detection-System/releases/tag/v0.2.0). |
 
-I build practical cybersecurity projects to strengthen my technical and analytical skills.
+### How I read an alert
 
-## 🛡️ Technical Skills
+In my [file activity lab](https://github.com/shaileshghangare-ai/Ransomware-Detection-System), editing 21 of 30 test files triggered a **HIGH** alert. Eight seconds later, the dashboard showed **REVIEW** with 14 changes. Both readings came from the same burst of edits as older events left the 10-second window. Adding the counts would have overstated the activity.
 
-- SIEM: Wazuh
-- SOC: Alert Triage, Log Analysis, MITRE ATT&CK
-- Security Tools: Nmap, Nessus, Wireshark, Burp Suite
-- Operating Systems: Kali Linux, Ubuntu, Windows
-- Programming: Python, PowerShell, Bash
-- Cloud Security: AWS IAM, S3, CloudWatch
-- Development: Git, GitHub, Streamlit
+For a real investigation, I would check backup and sync schedules, then compare the timestamps with endpoint logs to identify the process responsible.
 
-## 🚀 Cybersecurity Portfolio
+**Tools I use** · Wazuh, Wireshark, Python, PowerShell, Bash, Git and Streamlit on Windows, Ubuntu and Kali Linux.
 
-| Project | Key Highlights |
-|---|---|
-| Wazuh SIEM Lab | 11 alerts, 6 detection rules, custom SIEM dashboard |
-| SOC Analyst Lab | Analysis of 1,000 Windows Security events |
-| Phishing Email Analysis | Suspicious email and indicator analysis |
-| Digital Forensics Lab | Evidence hashing, timeline analysis and file recovery |
-| Malware Analysis Lab | Static analysis of a benign training sample |
-| Vulnerability Assessment | Nessus-based vulnerability assessment |
-| Network Enumeration | Authorized Nmap scanning |
-| AWS Security Labs | IAM, S3 and CloudWatch |
+## More projects
 
-## 📊 Featured Project
+| Area | Lab work |
+| --- | --- |
+| AI security | [NEUROVAJRA](https://github.com/shaileshghangare-ai/NEUROVAJRA) · Built an offline scanner for prompt injection, sensitive data exposure and risky AI responses, with optional local Ollama integration. |
+| Email security | [Phishing analysis](https://github.com/shaileshghangare-ai/Phishing-Analysis-Lab) · Inspected SPF, DKIM and DMARC results and compared sender and reply-to domains in synthetic emails. |
+| Digital forensics | [Evidence investigation](https://github.com/shaileshghangare-ai/Digital-Forensics-Lab) · Verified evidence hashes, built timelines and recovered a deleted file from a FAT16 image. |
+| Malware analysis | [Static analysis](https://github.com/shaileshghangare-ai/Malware-Analysis-Lab) · Examined a benign training sample in an isolated Kali Linux VM. |
+| Vulnerability assessment | [Nessus](https://github.com/shaileshghangare-ai/Nessus-Based-Vulnerability-Assessment-and-Security-Analysis) · [Nmap](https://github.com/shaileshghangare-ai/Network-Scanning-Using---Nmap) · [DVWA and Burp Suite](https://github.com/shaileshghangare-ai/Web-Application-Pentesting) |
+| AWS security | [IAM access](https://github.com/shaileshghangare-ai/AWS-Create-Group-and-user) · [Root account MFA](https://github.com/shaileshghangare-ai/AWS-IAM-Root-User-Multi-Factor-Authentication-MFA) · [S3 permissions](https://github.com/shaileshghangare-ai/AWS-S3-Bucket) · [CloudWatch](https://github.com/shaileshghangare-ai/AWS-cloudwatch) |
 
-### Wazuh SIEM Security Monitoring Lab
-
-- Custom Wazuh detection rules
-- SSH authentication monitoring
-- File Integrity Monitoring
-- MITRE ATT&CK mapping
-- Security alert investigation dashboard
-- SHA-256 evidence verification
-
-All security testing is conducted in authorized laboratory environments.
-
-## 🎯 Career Interests
-
-- SOC Analyst L1
-- Cybersecurity Analyst
-- SIEM Analyst
-- Security Operations Intern
-
-## 📫 Connect With Me
-
-- Email: shaileshghangare@gmail.com
-- GitHub: https://github.com/shaileshghangare-ai
-
----
-
-**Learn. Detect. Investigate. Secure.**
+I conduct security testing in authorized lab environments.
