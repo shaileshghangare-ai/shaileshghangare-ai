@@ -2,7 +2,7 @@
 
 **Aspiring SOC Analyst L1** · Nagpur, India · Open to entry-level security roles and internships
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/shailesh-ghangare-8a021234a/) [![Email me](https://img.shields.io/badge/Email%20me-03666C?style=for-the-badge)](mailto:shaileshghangare@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/shailesh-ghangare-8a021234a/) [![Email me](https://img.shields.io/badge/Email%20me-03666C?style=for-the-badge)](https://mail.google.com/mail/?view=cm&fs=1&to=shaileshghangare@gmail.com)
 
 [Network monitor demo report](https://github.com/shaileshghangare-ai/Network-Intrusion-Detection-System/blob/main/docs/demo-report.pdf) · [File activity lab report](https://github.com/shaileshghangare-ai/Ransomware-Detection-System/blob/main/docs/sample-report.pdf)
 
