@@ -1,10 +1,14 @@
-# Shailesh Ghangare
+![Shailesh Ghangare | SOC Analyst L1 and Blue Team Labs](soc-banner.png)
 
 **Aspiring SOC Analyst L1** · Nagpur, India · Open to entry-level security roles and internships
 
-[Email me](mailto:shaileshghangare@gmail.com) · [Network monitor demo report](https://github.com/shaileshghangare-ai/Network-Intrusion-Detection-System/blob/main/docs/demo-report.pdf) · [File activity lab report](https://github.com/shaileshghangare-ai/Ransomware-Detection-System/blob/main/docs/sample-report.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/shailesh-ghangare-8a021234a/) [![Email me](https://img.shields.io/badge/Email%20me-03666C?style=for-the-badge)](mailto:shaileshghangare@gmail.com)
+
+[Network monitor demo report](https://github.com/shaileshghangare-ai/Network-Intrusion-Detection-System/blob/main/docs/demo-report.pdf) · [File activity lab report](https://github.com/shaileshghangare-ai/Ransomware-Detection-System/blob/main/docs/sample-report.pdf)
 
 I build Python tools to investigate security alerts on Windows and Linux. I use logs and packet data to decide which alerts need a closer look.
+
+![Wazuh SIEM](https://img.shields.io/badge/Wazuh%20SIEM-075985?style=flat-square) ![Wireshark](https://img.shields.io/badge/Wireshark-075985?style=flat-square) ![Python](https://img.shields.io/badge/Python-164E63?style=flat-square) ![PowerShell](https://img.shields.io/badge/PowerShell-164E63?style=flat-square) ![Linux](https://img.shields.io/badge/Linux-1E3A5F?style=flat-square) ![Git](https://img.shields.io/badge/Git-1E3A5F?style=flat-square)
 
 ## Featured investigations
 
